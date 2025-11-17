@@ -1,0 +1,11 @@
+experiment: learners_compare
+dataset: data/processed/processed_data.parquet
+learners:
+  - s_learner
+  - t_learner
+  - x_learner
+  - causal_forest
+cv:
+  outer_folds: 5
+  inner_folds: 3
+metric: qini
